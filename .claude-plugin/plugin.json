@@ -11,6 +11,9 @@
   "repository": "https://github.com/CodeVirtox/rankila-plugin",
   "license": "MIT",
   "privacyPolicyUrl": "https://rankila.com/privacy",
+  "termsOfServiceUrl": "https://rankila.com/terms",
+  "supportUrl": "https://rankila.com/contact",
+  "documentationUrl": "https://github.com/CodeVirtox/rankila-plugin/blob/main/README.md",
   "keywords": [
     "rankila",
     "seo",
