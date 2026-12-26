@@ -1,0 +1,25 @@
+{
+  "name": "rankila",
+  "displayName": "Rankila",
+  "version": "1.0.0",
+  "description": "Write drafts, read SEO audits and prepare automations for your Rankila websites.",
+  "author": {
+    "name": "Rankila",
+    "email": "support@rankila.com"
+  },
+  "homepage": "https://rankila.com",
+  "repository": "https://github.com/CodeVirtox/rankila-plugin",
+  "license": "MIT",
+  "privacyPolicyUrl": "https://rankila.com/privacy",
+  "keywords": [
+    "rankila",
+    "seo",
+    "blog",
+    "articles",
+    "content",
+    "cms",
+    "website",
+    "mcp"
+  ],
+  "mcpServers": "./mcp.json"
+}
