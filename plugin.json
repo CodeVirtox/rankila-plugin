@@ -1,0 +1,14 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "rankila",
+  "version": "1.1.0",
+  "description": "Fix the findings of a Rankila SEO audit in the source code of your website, and save articles as drafts. Requires a Rankila account on the Pro or Agency plan.",
+  "author": {
+    "name": "Rankila",
+    "url": "https://rankila.com"
+  },
+  "homepage": "https://github.com/CodeVirtox/rankila-plugin/tree/copilot",
+  "repository": "https://github.com/CodeVirtox/rankila-plugin",
+  "license": "MIT",
+  "keywords": ["seo", "technical-seo", "website", "cms", "content", "mcp"]
+}

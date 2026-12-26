@@ -1,58 +1,46 @@
-# Rankila
+# Rankila for GitHub Copilot
 
-Connects your AI app, such as Claude or Cursor, to [Rankila](https://rankila.com), a website and content management platform, through Rankila's remote MCP server.
+Works on the SEO audit of your website where the cause is: in its source code. The plugin connects GitHub Copilot to [Rankila](https://rankila.com), a website and content management platform, through its remote MCP server.
 
-## Before you connect
+It is made by Rankila. It needs a Rankila account on the Pro or Agency plan, which are paid plans, and a website that is connected to that account.
 
-You need a Rankila account on the Pro or Agency plan.
+## Skills
+
+| Skill | What it does |
+| --- | --- |
+| `fix-seo-audit` | Reads the latest audit, groups its findings by cause (layout, route, content or hosting), fixes the code in the open repository, and checks the server's HTML |
+| `write-draft` | Checks for an existing article on the topic, writes a new one and saves it as a draft |
+
+Example requests:
+
+- "Fix the findings of my Rankila SEO audit in this repository."
+- "Which findings of the audit come from the layout, and which from the articles?"
+- "Write an article about this feature and save it as a draft in Rankila."
 
 ## Connect
 
-1. Install the plugin and choose **Connect**. Without the plugin, add `https://rankila.com/api/mcp` as a custom connector or MCP server.
-2. Sign in on rankila.com and choose what to allow. You can allow reading only, or also saving drafts.
-3. Ask, for example:
-   - "List my Rankila websites and their latest articles."
-   - "Which SEO issues should I fix first on my website?"
-   - "Write an article for my website and save it as a draft."
-   - "Prepare a weekly automation that writes articles for my website."
+After you install the plugin, sign in on rankila.com when Copilot asks, and choose what to allow: reading only, or also saving drafts. Sign-in uses OAuth. There is no key or token to configure. In Rankila, **Settings > AI apps** disconnects the app at once.
 
-Sign-in uses OAuth. There is no client ID, secret or token to configure.
+## Data and permissions
 
-## What agents can do
+The plugin has no scripts and no hooks. It runs nothing on your computer by itself.
 
 | Permission | Tools |
 | --- | --- |
 | Read | `list_sites`, `list_articles`, `get_article`, `get_latest_seo_audit`, `get_article_settings` |
 | Save drafts (optional) | `create_draft_article`, `update_draft_article`, `add_image`, `update_article_settings`, `create_automation` |
 
-Agents cannot publish, delete, or change a published article. New automations stay paused until you turn them on in Rankila.
-
-The plugin also has one skill, `write-draft`, which guides the agent when it writes an article or page.
+- The tools receive only what Copilot puts in a call, such as a website id or the text of a draft. The skills never send your source code to Rankila.
+- Copilot cannot publish, delete, or change a published article. New automations stay paused until you turn them on in Rankila.
+- The server runs at rankila.com and is updated separately from this plugin.
 
 ## Limits
 
-- 60 requests per minute per account.
-- 30 new drafts and automations, and 120 edits, per hour per account.
-- Images up to 25 MB.
+- An audit is started in Rankila. The plugin reads the latest one, up to 50 findings, the most severe first.
+- 60 requests per minute, and per hour 30 new drafts and automations and 120 edits, for each account.
 
-Articles written in the conversation use no Rankila credits. Articles written by an automation that you turned on use the credits of your plan.
+## Support
 
-## If something does not work
-
-- **The tools say that AI agent access is not included:** your plan is not Pro or Agency.
-- **"This connection can only read":** connect Rankila again and allow drafts.
-- **The app asks you to sign in again:** a connection ends after 30 days without use, or when you change your password.
-
-## Disconnect
-
-In Rankila, open **Settings > AI apps** and disconnect the app. Its access stops at once.
-
-## Privacy and support
-
-- [Privacy policy](https://rankila.com/privacy)
-- [Security](https://rankila.com/security)
-- support@rankila.com
-
-## License
+[Privacy policy](https://rankila.com/privacy) · support@rankila.com
 
 The files in this repository are under the [MIT License](LICENSE). The Rankila service, name and logo are not.
